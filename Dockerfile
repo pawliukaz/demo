@@ -1,4 +1,4 @@
-FROM webdevops/php-nginx-dev:8.3
+FROM webdevops/php-nginx-dev:8.4
 
 RUN chmod 1777 /tmp
 
